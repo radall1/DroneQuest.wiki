@@ -1,7 +1,7 @@
-## Installation
+## System Requirements
 The following steps have been verified to work on Ubuntu Linux 20.04 (you can check your version by typing `lsb_release -a` in the terminal) with ROS 1. Your experience may vary with other versions of Ubuntu and/or ROS. 
 
-### Dependencies 
+## Dependencies 
 Install the following dependencies using `pip3`:
 ```sh
 pip3 install mediapipe==0.8.1
@@ -10,7 +10,7 @@ pip3 install tensorflow==2.3.0
 pip3 install numpy==1.18.5
 ```
 
-### File Preparation
+## File Preparation
 1. Clone the repository to your Linux device 
 ```sh
 git clone https://github.com/radall1/DroneQuest.git
@@ -35,7 +35,7 @@ cd ~/[insert_your_path]/DroneQuest
 catkin build
 ```
 
-### Drone Preparation
+## Drone Preparation
 The drone must be registered on Vicon (motion capturing system) and compatible with the open-source Freyja (precise control flight stack) with the following caveats:
 
 1. When calibrating Vicon, the "north" of the drone should be the "west" of the player. In NIMBUS Lab, this means that the "north" of the drone should be pointing towards the two rows of desks. This is critical. 
@@ -48,7 +48,7 @@ self.subscriber = rospy.Subscriber("/vicon/GREG/GREG", TransformStamped, self.dr
 ```
 3. Freyja is typically used with custom firmware (hosted on the NIMBUS Drive). However, it can be used with new versions of ArduPilot (4.1+). For this to work, you need to (i) use the flight mode `Guided_NoGPS` for Freyja to "take over" and (ii) set ThrustAsThrust field for the parameter `G2_OPTIONS`.
 
-### Launch
+## Launch
 To launch the game, double click on the `DroneQuest` desktop application that should be located on your Desktop. Alternatively, you could run the `LAUNCH_ME.py` file in your `DroneQuest` directory using the following command:
 ```sh
 python3 ~/[insert_your_path]/DroneQuest/LAUNCH_ME.py
