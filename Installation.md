@@ -34,6 +34,7 @@ mv ~/[insert_your_path]/DroneQuest/DQ.desktop ~/Desktop
 cd ~/[insert_your_path]/DroneQuest 
 catkin build
 ```
+6. Install the `ARCADECLASSIC.TTF` font located in the `DroneQuest/frames/` directory for the game UI. Just double click on it and click "Install". 
 
 ## Drone Preparation
 The drone must be registered on Vicon (motion capturing system) and compatible with the open-source Freyja (precise control flight stack) with the following caveats:
