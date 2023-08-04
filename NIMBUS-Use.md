@@ -6,5 +6,5 @@ This is a quick guide if you'd like to use `GREG` (the drone that has two orange
 4. Connect a webcam to the computer. 
 5. Click on the DroneQuest desktop icon.
 6. Turn on the drone. If everything's good, you should see some messages on Freyja's terminal after you turn on the drone. 
-7. With the controller, give the drone just enough thrust to fly above the ground then **immediately** switch the control mode to computer control. Do **not** let it stabilize in the air before switching control. You should switch control to computer control as soon as it takes off the ground. 
+7. With the controller, give the drone just enough thrust to fly above the ground then **immediately** switch the control mode to computer control. Do **not** let it stabilize in the air before switching control. You should switch control to computer control as soon as it takes off the ground. This should have the drone hover over the center of the cage.
 8. Click on spacebar and start the game :) 
